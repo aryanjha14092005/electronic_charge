@@ -3,6 +3,9 @@ import os
 
 app = Flask(__name__)
 
+# 🔥 IMPORTANT: Auto reload templates
+app.config['TEMPLATES_AUTO_RELOAD'] = True
+
 @app.route('/')
 def home():
     return render_template('index.html')
@@ -23,7 +26,9 @@ def team():
 def contact():
     return render_template('contact.html')
 
+
 if __name__ == '__main__':
-    port = int(os.environ.get('PORT', 5000))
-    debug_mode = os.environ.get('FLASK_ENV') == 'development'
-    app.run(host='0.0.0.0', port=port, debug=debug_mode)
+    port = int(os.environ.get('PORT', 5001))
+    
+    # 🔥 Force debug ON for local development
+    app.run(host='0.0.0.0', port=port, debug=True)

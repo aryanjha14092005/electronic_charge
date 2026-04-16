@@ -1,4 +1,4 @@
-#!/home/aviral/Downloads/ecarstart_flask_app/ecarstart/.venv/bin/python
+#!/Users/aryanjha/Desktop/projects/Electric-Vehicle-Charge-and-Range-Analysis/ecarstart/.venv/bin/python3
 import sys
 from flask.cli import main
 if __name__ == '__main__':
